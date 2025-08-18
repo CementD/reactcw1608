@@ -1,0 +1,78 @@
+.yoda-app {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 25px;
+    color: #f0e68c;
+    background: #1b2735;
+    border-radius: 15px;
+    font-family: "Lucida Console", monospace;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+.yoda-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.yoda-header img {
+    width: 60px;
+    height: auto;
+}
+
+.yoda-header h2 {
+    color: #ffd700;
+    margin: 0;
+}
+
+.yoda-form textarea {
+    width: 95%;
+    height: 100px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    margin-bottom: 12px;
+    background: #a2b9bc;
+    resize: vertical;
+}
+
+.yoda-form button {
+    background: #6a994e;
+    color: #f0e68c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.yoda-form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(106, 153, 78, 0.5);
+}
+
+.yoda-error {
+    margin-top: 12px;
+    color: crimson;
+}
+
+.yoda-result {
+    margin-top: 25px;
+    background: #4a4e69;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.yoda-result h3 {
+    margin-bottom: 8px;
+    color: #ffd700;
+}
+
+.yoda-result p {
+    font-size: 16px;
+}
