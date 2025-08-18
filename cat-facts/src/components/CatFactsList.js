@@ -35,7 +35,7 @@ export default function CatFactsList() {
             if (fact) {
                 setFacts((prev) => [fact, ...prev]);
             }
-            setFact(data.fact);
+            setFact(data.fact); 
         } catch (err) {
             if (err.name !== "AbortError") {
                 setError(err.message);
